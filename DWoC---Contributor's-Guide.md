@@ -61,7 +61,7 @@ I'd like to add as a note here that the difficulty levels listed for each idea a
 
 ![image](https://miro.medium.com/max/1350/0*Szww85gHO9EcsWaq.png)
 
-Customization is an important part of emulation, and allowing the user to remap their button and control scheme woul greatly enhance the user experience.
+The example above is from an XBOX emulator, but the concept is the same. Customization is an important part of emulation, and allowing the user to remap their button and control scheme woul greatly enhance the user experience.
 
 This feature would let the user set their own key mappings for the various gameboy buttons through some graphical interface. Even if a GUI seems difficult to achieve, a CLI for the same would still greatly aid the process.
 
