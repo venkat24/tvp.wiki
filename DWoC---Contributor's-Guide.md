@@ -7,11 +7,11 @@
     - [Why is tvp special?](#why-is-tvp-special)
     - [How complete is tvp?](#how-complete-is-tvp)
   - [Potential Ideas](#potential-ideas)
+    - [Joystick Support](#joystick-support)
     - [Integrated Debugger](#integrated-debugger)
     - [Audio System](#audio-system)
     - [Extending Game Compatibility](#extending-game-compatibility)
-    - [Joystick Support](#joystick-support)
-    - [Button Remapper](#button-remapper)
+    - [Button Configurator](#button-configurator)
     - [Save States](#save-states)
     - [Play/Pause and Keyboard Shortcuts](#playpause-and-keyboard-shortcuts)
 
@@ -38,7 +38,7 @@ tvp is a simple emulator for the Nintendo GameBoy. It lets you play game ROMs on
 
 ### Why is tvp special?
 
-It's really not. There's hundreds if not thousands of GameBoy emulators already out there, and in every programming language imaginable, and that's probably because it's a pretty fun exercise. Understanding a hardware system and how it runs assembly code is a rewaring experience!
+It's not, actually. There's hundreds if not thousands of GameBoy emulators already out there, and in every programming language imaginable, and that's probably because it's a fun exercise. Understanding a hardware system and how it runs assembly code is a rewaring experience!
 
 In fact, if you _really_ want to learn about emulators, the best thing you can do is to try to build your own emulator. You can start with a simpler system like the CHIP-8 if you'd like, but the GameBoy is also quite simple to understand. There's plenty of guides, videos, and books about how to build an emulator - in fact there's a (reasonably active) subreddit [r/EmuDev](https://reddit.com/r/emudev) for emulator programming beginners and enthusiasts.
 
@@ -55,6 +55,15 @@ This is where you might be able to help!
 ## Potential Ideas
 
 I'd like to add as a note here that the difficulty levels listed for each idea are rather subjective. Feel free to explore an interesting idea even if it may seem difficult!
+
+
+### Joystick Support
+
+Console and handheld games are always best played on their native platform, and the best thing an emulator can do is try to come close. Hence, such games are often best played on a joystick or controller with a D-Pad.
+
+Adding support for an external joystick would be a great feature, and is aided by SFML's built in support for external input devices. This feature would also very well in tandem with the next one.
+
+Difficulty: **Medium**
 
 
 ### Integrated Debugger
@@ -96,16 +105,7 @@ Another aspect of game compatibility, is the presence of game specific hardware 
 Difficulty: **Medium**
 
 
-### Joystick Support
-
-Console and handheld games are always best played on their native platform, and the best thing an emulator can do is try to come close. Hence, such games are often best played on a joystick or controller with a D-Pad.
-
-Adding support for an external joystick would be a great feature, and is aided by SFML's built in support for external input devices. This feature would also very well in tandem with the next one.
-
-Difficulty: **Medium**
-
-
-### Button Remapper
+### Button Configurator
 
 ![image](https://miro.medium.com/max/1350/0*Szww85gHO9EcsWaq.png)
 
