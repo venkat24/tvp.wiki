@@ -1,5 +1,6 @@
 # Delta Winter of Code
 
+
 - [Delta Winter of Code](#delta-winter-of-code)
   - [Introduction for prospective contributers](#introduction-for-prospective-contributers)
     - [What is tvp?](#what-is-tvp)
@@ -12,7 +13,8 @@
     - [Joystick Support](#joystick-support)
     - [Button Remapper](#button-remapper)
     - [Save States](#save-states)
-  - [Play/Pause and Keyboard Shortcuts](#playpause-and-keyboard-shortcuts)
+    - [Play/Pause and Keyboard Shortcuts](#playpause-and-keyboard-shortcuts)
+
 
 ## Introduction for prospective contributers
 
@@ -28,9 +30,11 @@ The fastest way to crashcourse through the GameBoy architechture is to watch thi
 
 If you have any questions about anything here, please don't hesitate to shoot me an email at [venkat24@outlook.com](mailto:venkat24@outlook.com).
 
+
 ### What is tvp?
 
 tvp is a simple emulator for the Nintendo GameBoy. It lets you play game ROMs on your computer by simulating the same operations that the GameBoy's processor and other hardware components carry out, much like every other emulator out there.
+
 
 ### Why is tvp special?
 
@@ -40,15 +44,18 @@ In fact, if you _really_ want to learn about emulators, the best thing you can d
 
 With that said, if you're still looking to dive quickly into an existing project and code something up, go on ahead!
 
+
 ### How complete is tvp?
 
 tvp is by no means 100% done. Nothing is ever done, really, but that's not the point. There are still a lot of compatibility issues and performance issues, and some entire features (like sound!) are non-existent. It's also not the easiest thing to setup and run. 
 
 This is where you might be able to help!
 
+
 ## Potential Ideas
 
 I'd like to add as a note here that the difficulty levels listed for each idea are rather subjective. Feel free to explore an interesting idea even if it may seem difficult!
+
 
 ### Integrated Debugger
 
@@ -64,6 +71,7 @@ In terms of code, creating a debugger will involve building a system for an exte
 
 Difficulty: **Medium**
 
+
 ### Audio System
 
 This is currently a very sad, soundless emulator. The original GameBoy featured an audio system, responsible for producing game music and sound effects through the inbuilt speaker in the console. To emulate this feature, we must build the sound system's registers, which each control the settings for different wave generators. The developer can use these generators to produce the classic 8-bit audio effects.
@@ -76,6 +84,7 @@ However, the nice thing about working on an old and well documented system like 
 
 Difficulty: **Hard**
 
+
 ### Extending Game Compatibility
 
 Currently, Tetris is the only supported game. This is largely because there isn't an implementation for memory-banking yet, and so games larger than this base size of 32KB will not work.
@@ -86,6 +95,7 @@ Another aspect of game compatibility, is the presence of game specific hardware 
 
 Difficulty: **Medium**
 
+
 ### Joystick Support
 
 Console and handheld games are always best played on their native platform, and the best thing an emulator can do is try to come close. Hence, such games are often best played on a joystick or controller with a D-Pad.
@@ -93,6 +103,7 @@ Console and handheld games are always best played on their native platform, and 
 Adding support for an external joystick would be a great feature, and is aided by SFML's built in support for external input devices. This feature would also very well in tandem with the next one.
 
 Difficulty: **Medium**
+
 
 ### Button Remapper
 
@@ -102,7 +113,8 @@ Customization is an important part of emulation, and allowing the user to remap 
 
 This feature would let the user set their own key mappings for the various gameboy buttons through some graphical interface. Even if a GUI seems difficult to achieve, a CLI for the same would still greatly aid the process.
 
-**Medium**
+Difficulty: **Medium**
+
 
 ### Save States
 
@@ -116,7 +128,8 @@ If you don't want to touch the UI and would like to work on a more core feature,
 
 Difficulty: **Medium**
 
-## Play/Pause and Keyboard Shortcuts
+
+### Play/Pause and Keyboard Shortcuts
 
 There's no Pause/Play feature currently, so building one would be handy. Mapping these to keyboard bindings seems useful as well.
 
