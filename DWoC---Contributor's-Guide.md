@@ -7,13 +7,13 @@
     - [Why is tvp special?](#why-is-tvp-special)
     - [How complete is tvp?](#how-complete-is-tvp)
   - [Potential Ideas](#potential-ideas)
+    - [Button Configurator](#button-configurator)
     - [Joystick Support](#joystick-support)
     - [Integrated Debugger](#integrated-debugger)
+    - [Play/Pause and Keyboard Shortcuts](#playpause-and-keyboard-shortcuts)
     - [Audio System](#audio-system)
     - [Extending Game Compatibility](#extending-game-compatibility)
-    - [Button Configurator](#button-configurator)
     - [Save States](#save-states)
-    - [Play/Pause and Keyboard Shortcuts](#playpause-and-keyboard-shortcuts)
 
 
 ## Introduction for prospective contributers
@@ -57,6 +57,17 @@ This is where you might be able to help!
 I'd like to add as a note here that the difficulty levels listed for each idea are rather subjective. Feel free to explore an interesting idea even if it may seem difficult!
 
 
+### Button Configurator
+
+![image](https://miro.medium.com/max/1350/0*Szww85gHO9EcsWaq.png)
+
+Customization is an important part of emulation, and allowing the user to remap their button and control scheme woul greatly enhance the user experience.
+
+This feature would let the user set their own key mappings for the various gameboy buttons through some graphical interface. Even if a GUI seems difficult to achieve, a CLI for the same would still greatly aid the process.
+
+Difficulty: **Medium**
+
+
 ### Joystick Support
 
 Console and handheld games are always best played on their native platform, and the best thing an emulator can do is try to come close. Hence, such games are often best played on a joystick or controller with a D-Pad.
@@ -79,6 +90,15 @@ If you're considering working on a debugger, it doesn't necessary have to be GUI
 In terms of code, creating a debugger will involve building a system for an external object to be able to stop and start the CPU, and play with the contents of the Memory object at any tick of the CPU.
 
 Difficulty: **Medium**
+
+
+### Play/Pause and Keyboard Shortcuts
+
+There's no Pause/Play feature currently, so building one would be handy. Mapping these to keyboard bindings seems useful as well.
+
+As for the implementation, the emulator runs on a main loop in the main.cpp file, where it calls the video module to tick every turn. When this module ticks, we can check if a pause/play button command is given, and return a true/false state back to main, which can hold the loop.
+
+Difficulty: **Easy**
 
 
 ### Audio System
@@ -105,17 +125,6 @@ Another aspect of game compatibility, is the presence of game specific hardware 
 Difficulty: **Medium**
 
 
-### Button Configurator
-
-![image](https://miro.medium.com/max/1350/0*Szww85gHO9EcsWaq.png)
-
-Customization is an important part of emulation, and allowing the user to remap their button and control scheme woul greatly enhance the user experience.
-
-This feature would let the user set their own key mappings for the various gameboy buttons through some graphical interface. Even if a GUI seems difficult to achieve, a CLI for the same would still greatly aid the process.
-
-Difficulty: **Medium**
-
-
 ### Save States
 
 Games are hard. Older games are even harder. With save states, the user can record the state of the game at any point of time, and load and resume the game in the exact frame in the future. Save states are almost essential to playing classic games, and are the bread and butter for speedrunning.
@@ -127,12 +136,3 @@ This requires building a method that can query the state of every module, and se
 If you don't want to touch the UI and would like to work on a more core feature, you can try this one out.
 
 Difficulty: **Medium**
-
-
-### Play/Pause and Keyboard Shortcuts
-
-There's no Pause/Play feature currently, so building one would be handy. Mapping these to keyboard bindings seems useful as well.
-
-As for the implementation, the emulator runs on a main loop in the main.cpp file, where it calls the video module to tick every turn. When this module ticks, we can check if a pause/play button command is given, and return a true/false state back to main, which can hold the loop.
-
-Difficulty: **Easy**
